@@ -1,5 +1,21 @@
-[Welcome to the periodic_table_of_harmony wiki!
-](https://github.com/aibolem/periodic_table_of_harmony/wiki/)
+[Welcome to the periodic_table_of_harmony wiki!](https://github.com/aibolem/periodic_table_of_harmony/wiki/)
+
+@20251118 I already start using new Pi, discovered more then year ago ...
+
+it are attached to Quant world & frequences to better count things, wich was counted ARCHIMEd sience Math Pi, wich was good to create wheels  ...
+
+In Quantic world very tiny differances give huge gaps on length of whole Unierse; Because are goode to use in SPACE own "Pi" ... will explain soon ...
+
+I avaited my circles to together explain it, but how long ... world are in need ... global warming wich before was just CO² and probably also in some 
+
+circles they want to say that was my uncles wife, my lovely (tante) "bicola" Ciuris "fould was it?!"
+
+
+But today more goes to frequencys like useless retranslations wich made 80km high Ionosphere 800km and it became like a huge LINSE warming uPP planet or
+
+Solar Moon like egg on puale ...
+
+
 
 # branche menu
 
