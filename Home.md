@@ -1,4 +1,4 @@
-[Welcome to the periodic_table_of_harmony wiki!](https://github.com/aibolem/periodic_table_of_harmony/wiki/)
+[Welcome to the periodic_ttonaton_table_of_harmony wiki!](https://github.com/aibolem/periodic_ttonaton_table_of_harmony/wiki/)
 
 @20251118 I already start using new Pi, discovered more then year ago ...
 
@@ -17,9 +17,9 @@ Solar Moon like egg on puale ...
 
 
 
-# branche menu
+# branche menu on Physic Chemie d'wÅRdginal enad dialect ₽_RussiaN
 
-https://aibolem.github.io/periodic_table_of_harmony/public_html/index.html
+https://aibolem.github.io/periodic_ttonaton_table_of_harmony/public_html/index.html
 
 # Добро пожаловать в Периодическую таблицу гармонии!
 
@@ -31,7 +31,7 @@ https://aibolem.github.io/periodic_table_of_harmony/public_html/index.html
 
 Ссылки показывают родительские/дочерние отношения между узлами. Вставка заметки в тип шкалы разделит один из ее интервалов на два меньших интервала. Результирующий тип шкалы появится в строке выше. Такие типы шкалы называются родительскими , тогда как типы шкалы, полученные путем слияния двух соседних интервалов, называются дочерними .
 
-Ваши отзывы приветствуются! Если у вас есть вопросы, комментарии, предложения по редактированию, отчеты об ошибках, запросы на функции и т. д., пожалуйста, опубликуйте проблему здесь: https://github.com/keysmusician/Periodic-Table-of-Harmony/issues
+Ваши отзывы приветствуются! Если у вас есть вопросы, комментарии, предложения по редактированию, отчеты об ошибках, запросы на функции и т. д., пожалуйста, опубликуйте проблему здесь: https://github.com/aibolem/periodic_ttonaton_table_of_harmony/issues
 
 ![image](https://github.com/user-attachments/assets/1e460ece-bc86-49b4-805c-c390fb58fc74)
 
@@ -56,6 +56,6 @@ ___
 # branch main
 
 
-https://aibolem.github.io/periodic_table_of_harmony/index.html
+https://aibolem.github.io/periodic_ttonaton_table_of_harmony/index.html
 
 
