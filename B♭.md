@@ -43,3 +43,19 @@ Lua memory usage: 4135926/52428800 bytes
 Number of Wikibase entities loaded: 0/500
 -->
 
+<img width="361" height="145" alt="image" src="https://github.com/user-attachments/assets/8ff6f0b9-d4f4-4282-b55c-3024b97d6bf8" />
+
+
+
+<img width="324" height="161" alt="image" src="https://github.com/user-attachments/assets/575fed06-3d56-4e88-a08d-bb0bcd97cc9f" />
+
+
+https://en.wikipedia.org/wiki/Ionian_mode
+
+
+<img width="288" height="310" alt="image" src="https://github.com/user-attachments/assets/0a557b59-03c0-496b-9702-29f6446b1ce5" />
+
+
+https://en.wikipedia.org/wiki/Perfect_fifth
+
+
