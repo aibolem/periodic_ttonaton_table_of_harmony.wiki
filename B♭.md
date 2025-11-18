@@ -20,3 +20,26 @@ https://en.wikipedia.org/wiki/B_(musical_note)
 <div class="semitones-black"><a href="/wiki/A%E2%99%AF_(musical_note)" title="A♯ (musical note)"><span class="semitones-main">A♯</span></a><br><a href="/wiki/B%E2%99%AD_(musical_note)" title="B♭ (musical note)"><span class="semitones-main">B♭</span></a></div>
 <div class="semitones-white"><a class="mw-selflink selflink"><span class="semitones-main">B</span><br><span class="semitones-secondary">(C♭)</span></a></div>
 </div></div>
+
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.next‐6f7f965787‐gnvs4
+Cached time: 20251104192112
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [vary‐revision‐sha1, show‐toc]
+CPU time usage: 0.264 seconds
+Real time usage: 0.561 seconds
+Preprocessor visited node count: 3546/1000000
+Revision size: 6246/2097152 bytes
+Post‐expand include size: 27717/2097152 bytes
+Template argument size: 3933/2097152 bytes
+Highest expansion depth: 11/100
+Expensive parser function count: 6/500
+Unstrip recursion depth: 1/20
+Unstrip post‐expand size: 9657/5000000 bytes
+Lua time usage: 0.116/10.000 seconds
+Lua memory usage: 4135926/52428800 bytes
+Number of Wikibase entities loaded: 0/500
+-->
+
