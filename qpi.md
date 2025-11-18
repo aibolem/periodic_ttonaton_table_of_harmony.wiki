@@ -1,6 +1,6 @@
 # [Welcome to the qpi wiki!](https://github.com/barionleg/qpi/wiki/Home/)
 
-<img width="420" height="400" alt="image" src="https://github.com/user-attachments/assets/be7047a5-4837-4dfb-9733-c36a20860bea" />
+<img width="420" height="400" alt="qpi_⚻♬" src="https://github.com/user-attachments/assets/311d062d-47f7-4573-ad39-e6616e3a5d6b" />
 
 
 元Ä₽i©ი  20251118_22:36
